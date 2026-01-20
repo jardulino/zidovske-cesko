@@ -1,0 +1,1 @@
+# zidovske-cesko
